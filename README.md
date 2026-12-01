@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://tech.youtrust.co.jp/archive/author/sumiV2"><img src="https://img.shields.io/badge/Tech%20Blog-YOUTRUST-0f766e?style=flat-square&logo=hatenabookmark&logoColor=white" alt="Tech Blog" /></a>
+  <a href="https://speakerdeck.com/sumi8142"><img src="https://img.shields.io/badge/Speaker%20Deck-sumi8142-009287?style=flat-square&logo=speakerdeck&logoColor=white" alt="Speaker Deck" /></a>
   <a href="https://x.com/sumiV02"><img src="https://img.shields.io/badge/X-@sumiV02-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
 </p>
 
@@ -55,6 +56,10 @@
     </td>
   </tr>
 </table>
+
+## 🎤 Talks
+
+- **[不具合対応の属人化解消 泥臭イノベーション 〜AIで人は動かせない〜](https://speakerdeck.com/sumi8142/fuguai-taiou-no-zokujinka-kaishou-dorokusa-inobeshon-ai-de-hito-ha-ugokasenai)**<br /><sub>[Tamachi.sre#6](https://tamachi-sre.connpass.com/event/402227/)（2026/09/17）LT</sub>
 
 ## 🛠 Tech Stack
 
