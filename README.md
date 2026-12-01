@@ -1,0 +1,93 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:1e3a8a&height=160&section=header&text=sumiVer2&fontSize=48&fontColor=ffffff&animation=fadeIn" alt="sumiVer2" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+JP&weight=600&size=20&pause=1200&color=0F766E&center=true&vCenter=true&width=560&lines=SRE+%2F+Infrastructure+Engineer;AWS+%C3%97+Terraform+%C3%97+Datadog;%E4%BD%9C%E3%81%A3%E3%81%A6%E3%80%81%E5%B1%8A%E3%81%91%E3%81%A6%E3%80%81%E6%94%AF%E3%81%88%E3%82%8B" alt="SRE / Infrastructure Engineer" />
+</p>
+
+<p align="center">
+  <a href="https://tech.youtrust.co.jp/archive/author/sumiV2"><img src="https://img.shields.io/badge/Tech%20Blog-YOUTRUST-0f766e?style=flat-square&logo=hatenabookmark&logoColor=white" alt="Tech Blog" /></a>
+  <a href="https://x.com/sumiV02"><img src="https://img.shields.io/badge/X-@sumiV02-000000?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+</p>
+
+## 👋 About Me
+
+- 株式会社YOUTRUSTの **SRE**
+- キャリアSNS「YOUTRUST」のインフラ基盤（AWS・GCP）を、設計・構築・運用まで主担当として担当
+- Terraformによるインフラのコード化、本番ネットワークの再設計、DB・ミドルウェアの無停止アップグレード、開発環境の刷新が得意
+- 最近はオブザーバビリティ、セキュリティ、AIエージェントによる運用の自動化に取り組んでいます
+- 仕事の外では、Webサービスを作って公開しています 👇
+
+## 🚀 Products
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://milliq.app"><img src="https://milliq.app/icon.png" width="44" height="44" align="left" alt="MilliQ" /></a>
+      <a href="https://milliq.app"><b>MilliQ</b></a><br />
+      <sub>みんなで楽しめるリアルタイムクイズアプリ</sub>
+      <br clear="left" />
+      <p>4択・〇×クイズを作って参加コードを共有するだけ。教室・イベント・飲み会で、スマホから参加できます。</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://doc-host.com"><img src="https://doc-host.com/icon.png" width="44" height="44" align="left" alt="DocHost" /></a>
+      <a href="https://doc-host.com"><b>DocHost</b></a><br />
+      <sub>HTML・Markdownドキュメントのホスティング・共有</sub>
+      <br clear="left" />
+      <p>ファイルをアップロードするだけで共有URLを発行。テキストを選んでのコメント、フォルダ管理、パスワード保護に対応しています。</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://learn.kotsukotsu.dev"><img src="https://learn.kotsukotsu.dev/apple-icon.png" width="44" height="44" align="left" alt="職種別 知っておくべき技術" /></a>
+      <a href="https://learn.kotsukotsu.dev"><b>職種別 知っておくべき技術</b></a><br />
+      <sub>エンジニア・PdM・デザイナーの技術と深度</sub>
+      <br clear="left" />
+      <p>14の職種ごとに、知っておくべき技術とその深さをまとめた学習サイト。ブラウザで本物のDB・Linuxを触れるラボや、障害対応の演習もあります。</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://yoitaku.sumiver2-dev.workers.dev"><img src="https://yoitaku.sumiver2-dev.workers.dev/apple-touch-icon.png" width="44" height="44" align="left" alt="宵卓" /></a>
+      <a href="https://yoitaku.sumiver2-dev.workers.dev"><b>宵卓（よいたく）</b></a><br />
+      <sub>トランプ・サイコロをみんなで</sub>
+      <br clear="left" />
+      <p>大富豪・ブラックジャック・チンチロリンなど。集まった友達とスマホでルームに入って、すぐに遊べるパーティーゲームです。</p>
+    </td>
+  </tr>
+</table>
+
+## 🛠 Tech Stack
+
+**Cloud / Infra**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,gcp,cloudflare,terraform,docker,nginx,linux&theme=dark" alt="Cloud / Infra" />
+</p>
+
+**Observability / CI**
+
+<p>
+  <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog" />
+  <img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" alt="Sentry" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+**Database / Language**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,redis,ruby,rails,ts,nextjs,python&theme=dark" alt="Database / Language" />
+</p>
+
+## 🏅 Certifications
+
+<p>
+  <img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Professional-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS SAP" />
+  <img src="https://img.shields.io/badge/AWS-SysOps%20Administrator%20Associate-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS SOA" />
+  <img src="https://img.shields.io/badge/AWS-Developer%20Associate-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS DVA" />
+  <img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS SAA" />
+  <img src="https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="CCNA" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:1e3a8a&height=100&section=footer" alt="" />
+</p>
