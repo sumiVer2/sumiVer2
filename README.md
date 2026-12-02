@@ -61,11 +61,10 @@
 
 [YOUTRUST Tech Blog](https://tech.youtrust.co.jp/archive/author/sumiV2) に書いた記事です。
 
-<!-- BLOG-POST-LIST:START -->
-- `2026/08/28` [アプリを止めず、コードも変えずに、RDSのパスワードを毎月ローテーションする](https://tech.youtrust.co.jp/entry/2026/08/28/095607)
+<!-- BLOG-POST-LIST:START -->- `2026/08/28` [アプリを止めず、コードも変えずに、RDSのパスワードを毎月ローテーションする](https://tech.youtrust.co.jp/entry/2026/08/28/095607)
 - `2026/04/08` [ヘルプページをAIと共同運用する 〜 Notion→Git移行と自動更新システムの構築](https://tech.youtrust.co.jp/entry/2026/04/08/193037)
 - `2025/12/09` [2025年版にアーキテクチャ図を書き直してみた](https://tech.youtrust.co.jp/entry/infra-2025)
-- `2025/09/19` [AIを使用し、開発環境をスクラップ&ビルドで大幅刷新！チーム全体の開発生産性を劇的に向上させた取り組み](https://tech.youtrust.co.jp/entry/2025/09/19/181338)
+- `2025/09/19` [AIを使用し、開発環境をスクラップ&amp;ビルドで大幅刷新！チーム全体の開発生産性を劇的に向上させた取り組み](https://tech.youtrust.co.jp/entry/2025/09/19/181338)
 - `2025/06/20` [Terraform plan は通るのにapplyで失敗...ブランチデプロイ戦略で解決した運用改善事例](https://tech.youtrust.co.jp/entry/2025/06/20/165219)
 - `2025/04/18` [MCPに関する勉強会をしたらPdMが社内実装確認をCursorで作った件](https://tech.youtrust.co.jp/entry/2025/04/18/190500)
 - `2025/03/24` [RDSのアップグレードにBlue/Green Deploymentを使用してみた](https://tech.youtrust.co.jp/entry/2025/03/24/110900)
