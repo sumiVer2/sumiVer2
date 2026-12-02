@@ -90,8 +90,10 @@
   <img src="https://img.shields.io/badge/AWS-SysOps%20Administrator%20Associate-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS SOA" />
   <img src="https://img.shields.io/badge/AWS-Developer%20Associate-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS DVA" />
   <img src="https://img.shields.io/badge/AWS-Solutions%20Architect%20Associate-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS SAA" />
+  <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS CLF" />
   <img src="https://img.shields.io/badge/Python%203-%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E8%AA%8D%E5%AE%9A%E5%9F%BA%E7%A4%8E%E8%A9%A6%E9%A8%93-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python 3 エンジニア認定基礎試験" />
   <img src="https://img.shields.io/badge/Cisco-CCNA-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="CCNA" />
+  <img src="https://img.shields.io/badge/Oracle-Java%20Programmer%20Silver-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Certified Java Programmer, Silver" />
 </p>
 
 <p align="center">
