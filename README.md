@@ -80,7 +80,7 @@
 **Database / Language**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,redis,ruby,rails,ts,nextjs,python&theme=dark" alt="Database / Language" />
+  <img src="https://skillicons.dev/icons?i=mysql,redis,ruby,rails,ts,python&theme=dark" alt="Database / Language" />
 </p>
 
 ## 🏅 Certifications
