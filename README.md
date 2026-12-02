@@ -61,6 +61,7 @@
 
 [YOUTRUST Tech Blog](https://tech.youtrust.co.jp/archive/author/sumiV2) に書いた記事です。
 
+<!-- BLOG-POST-LIST:START -->
 - `2026/08/28` [アプリを止めず、コードも変えずに、RDSのパスワードを毎月ローテーションする](https://tech.youtrust.co.jp/entry/2026/08/28/095607)
 - `2026/04/08` [ヘルプページをAIと共同運用する 〜 Notion→Git移行と自動更新システムの構築](https://tech.youtrust.co.jp/entry/2026/04/08/193037)
 - `2025/12/09` [2025年版にアーキテクチャ図を書き直してみた](https://tech.youtrust.co.jp/entry/infra-2025)
@@ -71,6 +72,7 @@
 - `2025/03/19` [Datadogを活用して5XXエラーを解消したらサービス全体が高速化した話](https://tech.youtrust.co.jp/entry/2025/03/19/170447)
 - `2025/01/28` [Datadog導入時に行ったこと](https://tech.youtrust.co.jp/entry/2025/01/28/datadog_Initial_introduction)
 - `2024/09/10` [SESから自社開発に転職して感じたこと](https://tech.youtrust.co.jp/entry/2024/09/10/191904)
+<!-- BLOG-POST-LIST:END -->
 
 ## 🎤 Talks
 
