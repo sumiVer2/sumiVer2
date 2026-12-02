@@ -22,6 +22,8 @@ jobs:
           max_post_count: 30
           template: "- `$date` [$title]($url)$newline"
           date_format: "yyyy/mm/dd"
+          tag_post_pre_newline: true
+          disable_html_encoding: true
           commit_message: "Update tech blog posts"
           committer_username: "github-actions[bot]"
           committer_email: "41898282+github-actions[bot]@users.noreply.github.com"
